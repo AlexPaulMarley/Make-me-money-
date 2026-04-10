@@ -1,0 +1,35 @@
+#  Make-me-money- budget & ledger
+#
+#  `starting_capital_gbp` is the £50 grant the user funded the experiment with.
+#  `planned_allocation` is the intended first-week spend to stand up the business.
+#  `transactions` is the running append-only ledger: every expense and every income.
+#
+#  Use `python -m src.ledger` to mutate this file safely.
+
+starting_capital_gbp: 50.00
+currency: GBP
+
+planned_allocation:
+  - item: Upwork Connects (~60)
+    amount_gbp: 10.00
+    purpose: Bidding on outbound jobs (~10–20 connects per proposal)
+  - item: Fiverr Seller Plus (1 month)
+    amount_gbp: 6.00
+    purpose: Gig boosting, buyer requests, analytics
+  - item: Canva Pro (1 month)
+    amount_gbp: 10.00
+    purpose: CV / LinkedIn banner templates, brand assets
+  - item: Premium CV template pack
+    amount_gbp: 10.00
+    purpose: ATS-safe templates to deliver to clients
+  - item: Domain + simple portfolio page
+    amount_gbp: 10.00
+    purpose: Credibility; Upwork/Fiverr profiles link to it
+  - item: Reserve
+    amount_gbp: 4.00
+    purpose: Contingency
+
+# Running ledger. Each entry: { date, type: expense|income, amount_gbp, note, hours_spent? }
+# `hours_spent` is optional and only meaningful for income entries; it's used to
+# calculate effective hourly rate in `ledger report`.
+transactions: []
