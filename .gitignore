@@ -44,3 +44,5 @@ htmlcov/
 
 # Generated client deliverables (keep out of version control)
 outputs/
+node_modules/
+.next/
