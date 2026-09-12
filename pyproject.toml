@@ -1,0 +1,23 @@
+[project]
+name = "make-me-money"
+version = "0.1.0"
+description = "AI-leveraged freelancing toolkit: ledger, CV rewriter, Upwork proposal generator."
+requires-python = ">=3.10"
+dependencies = [
+    "anthropic>=0.40.0",
+    "click>=8.1.7",
+    "pyyaml>=6.0.1",
+    "python-dotenv>=1.0.1",
+]
+
+[project.scripts]
+ledger = "src.ledger:cli"
+cv-rewrite = "src.cv_rewrite:main"
+proposal-gen = "src.proposal_gen:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["src"]
